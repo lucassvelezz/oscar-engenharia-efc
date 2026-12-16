@@ -75,26 +75,21 @@ main{max-width:640px;margin:0 auto;padding:14px 14px calc(130px + env(safe-area-
 <main id="app"></main>
 <script>
 /* ===== CONFIGURAÇÃO ===== */
-var APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwxgHo-zzBmfMtY1gWXBpb-n8Nr8t7u4vt5oSDq3hjcpzdsc6yLNKkv6CPsbFpzWa3t/exec"; // URL do Web App do Google Apps Script (termina em /exec)
-var EXIGIR_TODAS = true;       // true = precisa votar nas 15 categorias
-var CHAVE = "efc_form_gerencia_votou_v2";
+var APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxKrbZ3whHr63Xc-mwiaG-h4ktK0enO6PZLI7V6K1i3L6ogRoCKZ0vNseBb-O9rd2sj/exec"; // URL do Web App do Google Apps Script (termina em /exec)
+var EXIGIR_TODAS = true;       // true = precisa votar nas 10 categorias
+var CHAVE = "efc_form_gerencia_votou_v1";
 
 var CATS=[
-["🚂","Locomotiva de Ouro","Para quem tem tração de sobra! Puxa iniciativas, mobiliza pessoas e faz os projetos avançarem, mesmo nas maiores rampas.","Orientação a resultados e protagonismo"],
-["🔍","Sherlock Holmes das Falhas","Para quem não sossega enquanto não encontra a causa raiz. Se uma locomotiva espirrar, essa pessoa já está investigando o histórico!","Aprendemos com erros e acertos"],
-["🛤️","AMV das Soluções","Para quem sempre encontra uma alternativa. Quando todo mundo enxerga um caminho bloqueado, essa pessoa já está mudando a rota!","Adaptamos a estratégia com agilidade"],
-["💰","Caçador de Desperdícios","Para quem faz o orçamento render mais que locomotiva descendo rampa! Encontra oportunidades de economia até onde ninguém imaginava.","Gerimos recursos com eficiência"],
-["📅","Cronograma Suíço","Para quem domina prazos, planos e entregas. Se o planejamento fosse um trem, essa pessoa saberia até o horário de chegada de cada vagão!","Planejamento e disciplina"],
-["🛠️","MacGyver Ferroviário","Para quem transforma desafios técnicos em soluções criativas, práticas e seguras. Parece que nasceu com uma caixa de ferramentas na cabeça!","Inovação e melhoria contínua"],
-["🔩","Rolamento de Ouro","Para quem reduz atritos, facilita conversas e mantém tudo girando. É praticamente o lubrificante oficial da equipe!","Humildade, respeito e colaboração"],
-["📡","Wi-Fi Humano","Para quem conecta pessoas, conhecimentos e áreas. Se alguém precisa encontrar um especialista, essa pessoa já tem o contato salvo!","Colaboramos como um só time"],
-["🚦","Sinal Verde da Segurança","Para quem sabe que o melhor resultado é aquele alcançado com segurança. Identifica riscos, orienta colegas e não deixa ninguém pegar um desvio perigoso!","Obsessão por segurança e gestão de riscos"],
-["🚃","Vagão de Ideias","Para quem tem tanta ideia que precisaria de uma composição inteira para transportá-las. Sempre chega com uma proposta nova!","Visão empreendedora e inovação"],
-["📊","SAP Sapiência","Para quem domina sistemas, dados e informações. Dizem que, quando o SAP apresenta um problema, é ele quem pede ajuda a essa pessoa!","Conhecimento e eficiência"],
-["🏗️","Ponte Rolante da Colaboração","Para quem ajuda a levantar os desafios mais pesados. Nunca deixa um colega carregando um problemão sozinho!","Cuidamos uns dos outros"],
-["🎓","Universidade sobre Trilhos","Para quem compartilha conhecimento com tanta naturalidade que qualquer conversa vira uma aula. É o treinamento itinerante da Engenharia!","Desenvolvemos nossas pessoas"],
-["🌱","Trilho Verde","Para quem pensa além da operação e busca soluções que respeitam recursos, meio ambiente e comunidades. Sustentabilidade está sempre no seu radar!","Respeitar nosso planeta e a sociedade"],
-["😄","KMEF do Bom Humor","Para quem percorre quilômetros e quilômetros de desafios sem perder a capacidade de fazer a equipe sorrir. Seu indicador de alegria está sempre em alta!","Valorizamos quem faz a nossa empresa"]
+["🛡️", "Guardião da Vida", "Quem mais demonstra compromisso com a segurança, prevenção de riscos e cuidado com as pessoas no ambiente ferroviário?", ""],
+["🚂", "Espírito Ferroviário", "Quem mais se destaca pela colaboração e integração entre as diferentes áreas e especialidades da engenharia ferroviária?", ""],
+["🤝", "Parceiro de Todas as Horas", "Quem está sempre disposto a ajudar os colegas e apoiar a equipe diante dos desafios do dia a dia?", ""],
+["✅", "Faz Acontecer", "Quem mais se destacou pela capacidade de transformar planejamento em entregas e resultados concretos?", ""],
+["♟️", "Mente Estratégica", "Quem demonstra maior capacidade de antecipar desafios, propor soluções e pensar no futuro da ferrovia?", ""],
+["🧩", "Resolve o Impossível", "Quem se destaca pela criatividade, iniciativa e capacidade de resolver problemas complexos?", ""],
+["🎯", "Olhar de Dono", "Quem demonstra maior senso de responsabilidade, comprometimento e cuidado com os recursos e resultados da empresa?", ""],
+["💡", "Mente Inovadora", "Quem mais contribuiu com ideias, tecnologias ou melhorias que transformaram a maneira de trabalhar?", ""],
+["⚡", "Energia que Contagia", "Quem consegue motivar as pessoas, promover um bom ambiente de trabalho e manter o entusiasmo diante dos desafios?", ""],
+["🏆", "Destaque do Ano", "Quem melhor representa os valores da Vale e o espírito de excelência, comprometimento e contribuição para a Engenharia Ferroviária?", ""]
 ];
 var RAW="Acassiane Santos, Adelane Patricio, Adma Oliveira, ALEXANDRE DA LUZ, Aliny Santos, Allan Maciel, Ana Victoria Costa, Andre Ferreira Silva, Andreia Nascimento, Ariane Bernal, Breno Frois, Bruno Cruz, Camila Silva, CLÁUDIO PEREIRA, Clemilson Ferreira, Costa Paulo, Danillo Lopes, Dario Mendes, David Sousa, Denio Fonseca, Diego Freitas, Diogenes Silva, Diullia Abreu, Drausio Morganti, Edilson Pinheiro, Edivalber Cantanhede, Elismar Ramos, Emanuel Sousa Mota, Emerson Santos, Fabiana Machado, Fabio Assuncao, Felipe Castro Santos, Fernando Alencar, Francisco Alves De Araujo Filho, Frederico Azevedo, Gabriel Viegas, Geyzon Alves, Gilcimar Rodrigues, Giovanni Dias, Guilherme Bandeira, Gustavo Maximo, Halan Sereno, Hamilton Silva, Harao Carvalho, Helio Antonio Rodrigues, Hidtonho Barbosa, Iara Melo, Jackson Bezerra, Joao Fagundes, Joao Paulo Lopes, JOEL PONTES, Jose Robson Leite De Almeida, Jose Santana Filho, Joseanderson Costa, Joselma Silva, Josenildo Lopes, Kleber Lima, Leonardo Jesus, Leonardo Oliveira Tavares, Liana Melo, Lorenni Evren Matias Barros, Lucas Velez, marcelo.s.santos, Marcos Azevedo, Marcos Carvalho, Marcos Sousa Silva, Matheus Souza, Mauricio Costa, Mayckon Felix Coelho, Milena Brenda Barros Gomes, Minelle Raposo Gonçalves_CONTR, Neudo Souza, Nicole Machado, Patricio Brito, Pedro Ataide Rodrigues, Pedro Bruzaca, Pedro Lisboa, Pedro Lucas Correa, Rafael Lima Costa, Renio Tavares, Ricardo Souza, Robert Rodrigues, Rogerio Pereira, Romildo Prazeres, ROMULO RAYAN PESTANA, RONILSON SANTOS, ROZIANE Santana, Sammya Camelo, Sidarta Trovao, Sinval Jose, Tarcio Toscano Filho, Thaiane Mayara Licar, Valdecy Bezerra, Veronica Figueiredo Campos, Vinicius Silva, Vivian Parreira, Vladimir Crisostomo, Walter Serra De Magalhaes, Willian Cavalcante, Sammya Camelo";
 
@@ -113,30 +108,23 @@ var vistos={},PESSOAS=[];
 RAW.split(",").forEach(function(n){var b=bonito(n),k=chave(b);if(b&&!vistos[k]){vistos[k]=1;PESSOAS.push(b)}});
 PESSOAS.sort(function(a,b){return a.localeCompare(b,"pt-BR",{sensitivity:"base"})});
 
-  /* ===== Estado compartilhado no Google Sheets ===== */
-  var JA_VOTARAM = [], envioEmAndamento = false;
-  function jaVotou(nome){return JA_VOTARAM.some(function(p){return chave(p)===chave(nome)})}
-  function consulta(id){
-    return new Promise(function(resolve,reject){
-      var url=String(APPS_SCRIPT_URL).trim();
-      if(!/^https:\/\/script\.google\.com\/macros\/s\/[^\s]+\/exec$/.test(url)){
-        reject(new Error("Configure a URL /exec do Google Apps Script no index.html."));return;
-      }
-      var cb="efcCallback"+Date.now()+Math.random().toString(36).slice(2);
-      var script=document.createElement("script"),terminou=false;
-      var timer=setTimeout(function(){fim(new Error("Tempo esgotado ao consultar o Google Sheets."))},15000);
-      function fim(erro,dados){if(terminou)return;terminou=true;clearTimeout(timer);delete window[cb];script.remove();erro?reject(erro):resolve(dados)}
-      window[cb]=function(d){if(!d||!d.ok)return fim(new Error(d&&d.erro||"Erro no backend."));
-        JA_VOTARAM=Array.isArray(d.votaram)?d.votaram:[];fim(null,d)};
-      script.onerror=function(){fim(new Error("Falha ao consultar o Google Apps Script."))};
-      script.src=url+(url.indexOf("?")>=0?"&":"?")+"callback="+encodeURIComponent(cb)+(id?"&id="+encodeURIComponent(id):"")+"&_="+Date.now();
-      document.head.appendChild(script);
-    });
-  }
-  function idEnvio(){
-    if(window.crypto&&crypto.randomUUID)return crypto.randomUUID().replace(/-/g,"");
-    return "v"+Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2);
-  }
+/* ===== sincronizacao de votantes e elegibilidade ===== */
+var LIDERES = ["Vladimir Crisostomo", "Pedro Lisboa", "Vivian Parreira", "Veronica Figueiredo Campos", "Renio Tavares", "Aliny Santos", "Gustavo Maximo", "Hamilton Silva"];
+var JA_VOTARAM=[],envioEmAndamento=false;
+function jaVotou(p){return JA_VOTARAM.some(function(n){return chave(n)===chave(p)})}
+function ehLider(p){return LIDERES.some(function(n){return chave(n)===chave(p)})}
+function usadoEmOutra(i,p){return CATS.some(function(_,j){return i!==j&&sel[j]===p})}
+function idEnvio(){return "v"+Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)}
+function consulta(id){return new Promise(function(resolve,reject){
+ var url=String(APPS_SCRIPT_URL).trim();
+ if(!/^https:\/\/script\.google\.com\/macros\/s\/[^\s]+\/exec$/.test(url))return reject(new Error("Configure a URL /exec do Google Apps Script no HTML."));
+ var cb="efcCb"+Date.now()+Math.random().toString(36).slice(2),tag=document.createElement("script"),done=false;
+ var timer=setTimeout(function(){fim(new Error("Consulta ao Sheets demorou demais."))},15000);
+ function fim(err,data){if(done)return;done=true;clearTimeout(timer);delete window[cb];tag.remove();err?reject(err):resolve(data)}
+ window[cb]=function(data){if(!data||!data.ok)return fim(new Error(data&&data.erro||"Falha no backend."));JA_VOTARAM=data.votaram||[];fim(null,data)};
+ tag.onerror=function(){fim(new Error("Não foi possível consultar os participantes."))};
+ tag.src=url+"?callback="+encodeURIComponent(cb)+(id?"&id="+encodeURIComponent(id):"")+"&_="+Date.now();document.head.appendChild(tag)
+})}
 /* ===== UI ===== */
 var app=document.getElementById("app"),prog=document.getElementById("prog"),btn,wrap,telaId,btnOk,quem;
 var EU="eu",sel={},cards={},aberto=-1;
@@ -149,7 +137,7 @@ function telaFinal(agora){
   var d=el("div","done");
   var im=el("img");im.src=document.querySelector(".ts-coord img").src;im.alt="";d.appendChild(im);
   d.appendChild(el("h2","",agora?"Votos registrados!":"Você já votou"));
-  d.appendChild(el("p","",agora?"Obrigado por participar. Seus votos foram enviados.":"Já recebemos os seus votos neste dispositivo. Obrigado por participar!"));
+  d.appendChild(el("p","",agora?"Obrigado por participar. Seus votos foram enviados.":"Este nome já registrou seus votos. Obrigado por participar!"));
   d.appendChild(el("p","","Cada pessoa pode votar apenas uma vez."));
   app.appendChild(d);window.scrollTo(0,0)}
 
@@ -175,8 +163,8 @@ function fechar(){
 function lista(i,q){
   var c=cards[i],ul=c.ul;ul.innerHTML="";var k=chave(q.trim()),n=0,tot=0;
   PESSOAS.forEach(function(p){
-      if(i===EU&&jaVotou(p))return;
-    if(i!==EU&&p===sel[EU])return;   /* quem se identificou não aparece nas categorias */
+    if(i===EU&&jaVotou(p))return;
+    if(i!==EU&&(p===sel[EU]||ehLider(p)||usadoEmOutra(i,p)))return;
     tot++;
     if(k&&chave(p).indexOf(k)<0)return;n++;
     var li=el("li"),b=el("button","opt"+(sel[i]===p?" on":""),p);b.type="button";
@@ -196,11 +184,15 @@ function marcar(i){
   var c=cards[i],v=sel[i];
   c.lab.textContent=v||(i===EU?"Selecione seu nome":"Selecione uma pessoa");
   c.btn.classList.toggle("has",!!v);c.root.classList.toggle("ok",!!v);atualizar()}
-function escolher(i,p){sel[i]=p;marcar(i);fechar()}
+function escolher(i,p){
+ if(i===EU&&jaVotou(p)){toast("Este nome já votou.");return}
+ if(i!==EU&&(p===sel[EU]||ehLider(p)||usadoEmOutra(i,p))){toast("Esta pessoa não está disponível nesta categoria.");return}
+ sel[i]=p;marcar(i);fechar()
+}
 
 function irParaVotar(){
   if(!sel[EU]){toast("Selecione seu nome para continuar.");return}
-    if(jaVotou(sel[EU])){delete sel[EU];marcar(EU);toast("Este nome já registrou seus votos.");return}
+  if(jaVotou(sel[EU])){delete sel[EU];marcar(EU);toast("Este nome já votou.");return}
   var tirou=0;
   CATS.forEach(function(_,i){if(sel[i]&&sel[i]===sel[EU]){delete sel[i];marcar(i);tirou++}});
   fechar();telaId.hidden=true;wrap.hidden=false;quem.textContent=sel[EU];
@@ -230,7 +222,7 @@ function criarCard(i,pai,titulo,desc,cultura,num){
 
 function montar(){
   telaId=el("div","cats");
-  var info=el("div","info");info.innerHTML="<b>Antes de votar, identifique-se.</b> Seu nome não aparecerá nas listas das categorias, pois não é permitido votar em si mesmo. Cada pessoa pode registrar <b>um único formulário</b>.";
+  var info=el("div","info");info.innerHTML="<b>Antes de votar, identifique-se.</b> Seu nome não aparecerá nas listas das categorias, pois não é permitido votar em si mesmo. Cada nome pode registrar <b>um único formulário</b>.";
   telaId.appendChild(info);
   criarCard(EU,telaId,"👤 Quem é você?","Selecione seu nome na lista. Você pode pesquisar digitando.","",0);
   btnOk=el("button","btn primary enviar pend","Continuar");btnOk.type="button";btnOk.onclick=irParaVotar;telaId.appendChild(btnOk);
@@ -238,7 +230,7 @@ function montar(){
   wrap=el("div","cats");wrap.id="cats";wrap.hidden=true;
   var vc=el("div","info vc");vc.appendChild(document.createTextNode("Votando como "));quem=el("b");vc.appendChild(quem);
   var tr=el("button","trocar","Trocar");tr.type="button";tr.onclick=irParaId;vc.appendChild(tr);wrap.appendChild(vc);
-  var i2=el("div","info");i2.innerHTML="Toque em cada categoria, busque o nome e selecione <b>uma pessoa</b>. A mesma pessoa pode ser escolhida em mais de uma categoria.";wrap.appendChild(i2);
+  var i2=el("div","info");i2.innerHTML="Toque em cada categoria, busque o nome e selecione <b>uma pessoa</b>. Cada pessoa pode ser escolhida apenas uma vez por formulário. Líderes podem votar, mas não concorrem.";wrap.appendChild(i2);
   CATS.forEach(function(ct,i){criarCard(i,wrap,ct[0]+" "+ct[1],ct[2],ct[3],i+1)});
   btn=el("button","btn primary enviar","Enviar votos");btn.type="button";btn.onclick=aoEnviar;wrap.appendChild(btn);
   wrap.appendChild(el("p","aviso","Revise antes de enviar: o voto não pode ser alterado depois."));
@@ -246,9 +238,9 @@ function montar(){
   prog.hidden=false;atualizar()}
 
 function aoEnviar(){
-    if(envioEmAndamento)return;
+  if(envioEmAndamento)return;
+  var usados={};for(var j=0;j<CATS.length;j++){if(sel[j]){var k=chave(sel[j]);if(usados[k]||ehLider(sel[j])||sel[j]===sel[EU]){toast("Há um voto repetido ou em pessoa não elegível.",6000);return}usados[k]=true}}
   if(!sel[EU]){toast("Primeiro diga quem é você.");return}
-    if(jaVotou(sel[EU])){toast("Este nome já votou.");return}
   var faltam=[];CATS.forEach(function(_,i){if(!sel[i])faltam.push(i)});
   if(EXIGIR_TODAS&&faltam.length){var c=cards[faltam[0]];fechar();
     c.root.scrollIntoView({behavior:"smooth",block:"center"});c.root.classList.remove("flash");void c.root.offsetWidth;c.root.classList.add("flash");
@@ -264,40 +256,31 @@ function revisar(){
   v.onclick=function(){ov.remove()};ok.onclick=function(){enviar(ok,ov)};
   sf.appendChild(ok);sf.appendChild(v);sh.appendChild(sb);sh.appendChild(sf);ov.appendChild(sh);document.body.appendChild(ov)}
 
-  function enviar(ok,ov){
-    if(envioEmAndamento)return;
-    envioEmAndamento=true;ok.disabled=true;ok.textContent="Verificando...";
-    function falha(m){envioEmAndamento=false;ok.disabled=false;ok.textContent="Confirmar e enviar";toast(m,7000)}
-    var id=idEnvio(), url=String(APPS_SCRIPT_URL).trim();
-    var payload={id:id,votante:sel[EU],votos:CATS.map(function(ct,i){return{n:i+1,categoria:ct[1],pessoa:sel[i]||""}})};
-    consulta().then(function(){
-      if(jaVotou(sel[EU])){ov.remove();telaFinal(false);return}
-      ok.textContent="Enviando votos...";
-      /* no-cors evita o bloqueio CORS do redirecionamento do ContentService.
-         A confirmação real vem da consulta posterior ao Google Sheets. */
-      return fetch(url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)})
-      .then(function(){
-        ok.textContent="Confirmando registro...";
-        var tentativas=0;
-        function conferir(){
-          return consulta(id).then(function(d){
-            if(d.confirmado){ov.remove();telaFinal(true);return}
-            if(jaVotou(sel[EU]))throw new Error("Este nome já registrou um voto. Se foi você, atualize a página.");
-            if(++tentativas>=12)throw new Error("Não foi possível confirmar o registro. Atualize a página antes de tentar novamente.");
-            return new Promise(function(resolve){setTimeout(resolve,1500)}).then(conferir);
-          });
-        }
-        return conferir();
-      });
-    }).catch(function(e){falha(e.message||"Erro ao enviar os votos.")});
-  }
-  function iniciar(){
-    app.innerHTML="";
-    var box=el("div","info","Consultando participantes disponíveis...");app.appendChild(box);
-    consulta().then(function(){app.innerHTML="";montar()}).catch(function(e){
-      app.innerHTML="";var aviso=el("div","info",e.message);app.appendChild(aviso);
-      var retry=el("button","btn primary","Tentar novamente");retry.type="button";retry.onclick=iniciar;app.appendChild(retry);
-    });
-  }
-  iniciar();
-  </script></body></html>
+function enviar(ok,ov){
+ if(envioEmAndamento)return;envioEmAndamento=true;ok.disabled=true;ok.textContent="Verificando...";
+ function falha(m){envioEmAndamento=false;ok.disabled=false;ok.textContent="Confirmar e enviar";toast(m,7000)}
+ var url=String(APPS_SCRIPT_URL).trim(),id=idEnvio();
+ var payload={id:id,votante:sel[EU],votos:CATS.map(function(ct,i){return{n:i+1,categoria:ct[1],pessoa:sel[i]||""}})};
+ consulta().then(function(){
+  if(jaVotou(sel[EU])){ov.remove();telaFinal(false);return}
+  ok.textContent="Enviando votos...";
+  return fetch(url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)}).then(function(){
+   ok.textContent="Confirmando registro...";var tentativas=0;
+   function conferir(){return consulta(id).then(function(d){
+    if(d.confirmado){ov.remove();telaFinal(true);return}
+    if(jaVotou(sel[EU]))throw new Error("Este nome já votou. Confira a planilha.");
+    if(++tentativas>=12)throw new Error("Não foi possível confirmar o registro. Confira a planilha antes de tentar novamente.");
+    return new Promise(function(resolve){setTimeout(resolve,1500)}).then(conferir)
+   })}return conferir()
+  })
+ }).catch(function(e){falha(e.message||"Erro ao registrar votos.")})
+}
+function iniciar(){
+ app.innerHTML="";app.appendChild(el("div","info","Consultando participantes disponíveis..."));
+ consulta().then(function(){app.innerHTML="";montar()}).catch(function(e){
+  app.innerHTML="";app.appendChild(el("div","info",e.message));
+  var b=el("button","btn primary","Tentar novamente");b.type="button";b.onclick=iniciar;app.appendChild(b)
+ })
+}
+iniciar();
+</script></body></html>
